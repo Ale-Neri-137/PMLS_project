@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "dreamingnetz"
+version = "0.1.0"
+description = "Two-dimensional parallel tempering for the dreaming Hopfield model"
+authors = [{name = "Alessandro Neri"}]
+readme = "README.md"
+license = "MIT"
+requires-python = ">=3.10"
+dependencies = ["numpy>=1.24", "numba>=0.59", "scipy>=1.10", "filelock>=3.13"]
+
+[project.optional-dependencies]
+notebooks = ["jupyterlab>=4", "matplotlib>=3.7"]
+test = ["pytest>=7.4"]
+
+[tool.setuptools]
+packages = ["dreamingnetz"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
